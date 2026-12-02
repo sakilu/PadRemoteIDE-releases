@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-24T04:33:42Z",
+  "generatedAt": "2026-12-02T04:33:34Z",
   "agents": {
     "agy": {
       "name": "Antigravity CLI",
@@ -500,6 +500,16 @@
     "claude": {
       "name": "Claude Code",
       "commands": [
+        {
+          "command": "/access",
+          "description": {
+            "en": "View the verification programs your account is in",
+            "zh-Hant": "檢視你的帳號已加入的驗證計畫",
+            "ja": "アカウントが参加している認証プログラムを表示",
+            "zh-Hans": "查看你的账号已加入的验证计划"
+          },
+          "source": "cli:claude 2.1.334 slash menu"
+        },
         {
           "command": "/add-dir",
           "description": {
