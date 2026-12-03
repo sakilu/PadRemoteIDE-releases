@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T04:33:34Z",
+  "generatedAt": "2026-12-03T04:36:51Z",
   "agents": {
     "agy": {
       "name": "Antigravity CLI",
@@ -406,6 +406,16 @@
           "source": "https://antigravity.google/docs/cli/reference"
         },
         {
+          "command": "/run-workflow",
+          "description": {
+            "en": "Write and run a Python workflow script orchestrating agents",
+            "zh-Hant": "撰寫並執行協調多個代理的 Python 工作流程",
+            "ja": "複数エージェントを統括するPythonワークフローを実行",
+            "zh-Hans": "编写并运行协调多个智能体的 Python 工作流"
+          },
+          "source": "cli:agy 1.5.22 slash menu"
+        },
+        {
           "command": "/schedule",
           "description": {
             "en": "Run an instruction on a schedule or as a one-time timer",
@@ -436,6 +446,16 @@
           "source": "https://antigravity.google/docs/cli/reference"
         },
         {
+          "command": "/swarm",
+          "description": {
+            "en": "Run several agents in parallel on one task (preview)",
+            "zh-Hant": "多個代理並行處理同一任務（預覽，耗額度）",
+            "ja": "複数エージェントで一つのタスクを並列実行（プレビュー）",
+            "zh-Hans": "多个智能体并行处理同一任务（预览，耗额度）"
+          },
+          "source": "cli:agy 1.5.22 slash menu"
+        },
+        {
           "command": "/tasks",
           "description": {
             "en": "Monitor background shell tasks",
@@ -464,6 +484,16 @@
             "zh-Hans": "启动多 Agent 协作团队"
           },
           "source": "https://antigravity.google/docs/cli/reference"
+        },
+        {
+          "command": "/thinking",
+          "description": {
+            "en": "Toggle streaming the model's full thinking in transcript",
+            "zh-Hant": "切換是否在對話紀錄中串流顯示完整思考",
+            "ja": "モデルの思考全文のストリーム表示を切替",
+            "zh-Hans": "切换是否在对话记录中流式显示完整思考"
+          },
+          "source": "cli:agy 1.5.22 slash menu"
         },
         {
           "command": "/title",
