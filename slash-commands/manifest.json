@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T04:36:51Z",
+  "generatedAt": "2026-12-12T04:36:30Z",
   "agents": {
     "agy": {
       "name": "Antigravity CLI",
@@ -486,6 +486,16 @@
           "source": "https://antigravity.google/docs/cli/reference"
         },
         {
+          "command": "/theme",
+          "description": {
+            "en": "Select the CLI color scheme",
+            "zh-Hant": "選擇 CLI 配色主題",
+            "ja": "CLI の配色テーマを選択",
+            "zh-Hans": "选择 CLI 配色方案"
+          },
+          "source": "cli:agy 1.5.29 slash menu"
+        },
+        {
           "command": "/thinking",
           "description": {
             "en": "Toggle streaming the model's full thinking in transcript",
@@ -869,6 +879,16 @@
             "zh-Hans": "设置推理强度"
           },
           "source": "https://code.claude.com/docs/en/commands.md"
+        },
+        {
+          "command": "/eval-builder",
+          "description": {
+            "en": "Measure /code-review and Approvals classifiers on this repo",
+            "zh-Hant": "評估 /code-review 與 Approvals 分類器在此儲存庫的成效",
+            "ja": "このリポジトリで /code-review と Approvals 分類器を評価",
+            "zh-Hans": "评估 /code-review 和 Approvals 分类器在此仓库的效果"
+          },
+          "source": "cli:claude 2.1.346 slash menu"
         },
         {
           "command": "/exit",
