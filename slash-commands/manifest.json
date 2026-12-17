@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T04:36:30Z",
+  "generatedAt": "2026-12-17T04:37:23Z",
   "agents": {
     "agy": {
       "name": "Antigravity CLI",
@@ -2054,6 +2054,16 @@
             "zh-Hans": "设置 Codex 无需询问即可执行的操作"
           },
           "source": "https://developers.openai.com/codex/cli/slash-commands.md"
+        },
+        {
+          "command": "/persistent",
+          "description": {
+            "en": "Enable persistent mode",
+            "zh-Hant": "啟用持續模式",
+            "ja": "永続モードを有効にする",
+            "zh-Hans": "启用持久模式"
+          },
+          "source": "cli:codex 0.178.0 slash menu"
         },
         {
           "command": "/personality",
