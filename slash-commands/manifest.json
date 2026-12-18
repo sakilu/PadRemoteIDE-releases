@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T04:37:23Z",
+  "generatedAt": "2026-12-18T04:35:08Z",
   "agents": {
     "agy": {
       "name": "Antigravity CLI",
@@ -144,6 +144,16 @@
             "zh-Hans": "查看剩余 G1 点数"
           },
           "source": "https://antigravity.google/docs/cli/reference"
+        },
+        {
+          "command": "/detach",
+          "description": {
+            "en": "Detach from the shared CLI server, keep sessions running",
+            "zh-Hant": "中斷與共用 CLI 伺服器的連線，工作階段持續執行",
+            "ja": "共有 CLI サーバーから切断し、セッションは継続",
+            "zh-Hans": "断开与共享 CLI 服务器的连接，会话继续运行"
+          },
+          "source": "cli:agy 1.6.0 slash menu"
         },
         {
           "command": "/diff",
@@ -514,6 +524,16 @@
             "zh-Hans": "切换终端窗口标题更新"
           },
           "source": "https://antigravity.google/docs/cli/reference"
+        },
+        {
+          "command": "/upgrade",
+          "description": {
+            "en": "Show your plan and open the upgrade page",
+            "zh-Hant": "顯示目前方案並開啟升級頁面",
+            "ja": "現在のプランを表示し、アップグレードページを開く",
+            "zh-Hans": "显示当前套餐并打开升级页面"
+          },
+          "source": "cli:agy 1.6.0 slash menu"
         },
         {
           "command": "/usage",
