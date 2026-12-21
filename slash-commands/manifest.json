@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T04:35:08Z",
+  "generatedAt": "2026-12-21T04:37:15Z",
   "agents": {
     "agy": {
       "name": "Antigravity CLI",
@@ -679,6 +679,28 @@
             "zh-Hans": "提出不计入对话历史的旁支问题"
           },
           "source": "https://code.claude.com/docs/en/commands.md"
+        },
+        {
+          "command": "/buddy",
+          "description": {
+            "en": "See your buddies and pick one to sit by the prompt",
+            "ja": "バディを見て入力欄の横に置く1体を選ぶ",
+            "zh-Hant": "查看夥伴並選一位陪在輸入框旁",
+            "zh-Hans": "查看伙伴并选一个陪在输入框旁",
+            "hi": "अपने साथी देखें और प्रॉम्प्ट के पास रखने को एक चुनें",
+            "es": "Ver tus compañeros y elegir uno junto al prompt",
+            "ar": "اعرض رفاقك واختر واحدًا ليجلس بجانب الموجّه",
+            "fr": "Voir vos compagnons et en choisir un près du prompt",
+            "bn": "আপনার সঙ্গীদের দেখুন ও প্রম্পটের পাশে একজন বাছুন",
+            "pt": "Ver seus companheiros e escolher um para ficar no prompt",
+            "id": "Lihat buddy Anda dan pilih satu di samping prompt",
+            "ur": "اپنے ساتھی دیکھیں اور پرامپٹ کے پاس ایک چنیں",
+            "ru": "Посмотреть компаньонов и выбрать одного у строки ввода",
+            "de": "Buddys ansehen und einen für die Eingabezeile wählen",
+            "ko": "버디를 보고 프롬프트 옆에 둘 하나를 선택",
+            "it": "Vedi i tuoi compagni e scegline uno accanto al prompt"
+          },
+          "source": "cli:claude 2.1.353 slash menu"
         },
         {
           "command": "/bug",
